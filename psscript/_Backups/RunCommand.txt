@@ -1,0 +1,15 @@
+.\ADM_ConsolidatedScript.ps1'	-trnPath "C:\psscript\ADM\2025-08-11.adatdtn.csv" -posPath "C:\psscript\ADM\2025-08-11.adatpos.csv"
+.\RBC_ConsolidatedScript.ps1 	-trnPath "C:\psscript\RBC\RBC TRN.csv" -posPath "C:\psscript\RBC\SOM-99_VALXL_20250520.xlsx"
+.\BARC_ConsolidatedScript.ps1 	-trnPath "C:\psscript\Barclays\Transactions\20 Aug 2025.csv" -posPath "C:\psscript\Barclays\Balances\20 Aug 2025.csv"
+.\UBS_ConsolidatedScript.ps1 	-trnPath "C:\psscript\UBS\2025-10-15 SEC_TRX.csv" -posPath "C:\psscript\UBS\2025-10-15 SEC_POSITION.csv"
+.\IB_ConsolidatedScript.ps1 	-filePath "C:\psscript\IB\IB_Activity_Table.xlsx"
+
+
+
+
+
+
+Did not convert 
+- RBC_POS_SrcConvert.ps1
+- IB all except POS & TRAN
+- UBS Sec & Reconcilliation

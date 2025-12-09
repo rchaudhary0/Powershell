@@ -1,0 +1,2 @@
+& '.\Bloomberg - DataLoad.ps1' -ExcelPath "C:\psscript\Bloomberg\Bloomberg Data 250930.xlsm" -SqlServer "Localhost" -Database "TradeBlotter_v2" -Typed
+& '.\Bloomberg - DataLoad.ps1' -ExcelPath "C:\psscript\Bloomberg\Bloomberg Data 250930.xlsm" -SqlServer "Localhost" -Database "TradeBlotter_v2" -Typed
